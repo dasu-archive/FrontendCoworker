@@ -1,0 +1,6 @@
+# runtime data
+/body/n8n/data/
+/body/ollama/data/
+
+# env
+/body/.env
